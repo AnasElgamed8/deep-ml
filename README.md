@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 2 problems · 0 labs · 1 math · 2 intuition
+**6** solved · 2 problems · 0 labs · 1 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Every input meets every error](https://www.deep-ml.com/intuition/every-input-meets-every-error) | easy | 2026-12-06 | [solution](intuition/every-input-meets-every-error-every-input-meets-every-error) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-06 | [solution](intuition/match-score-match-score) |
 | [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-06 | [solution](intuition/whos-to-blame-who-s-to-blame) |
 
