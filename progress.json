@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:05:58.673Z",
+  "generated_at": "2026-12-07T20:14:17.907Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -136,9 +136,9 @@
       "url": "https://www.deep-ml.com/problems/1272",
       "path": "problems/1272-tensor-puzzle-identity-matrix-from-comparisons",
       "first_solved_at": "2026-12-07T20:05:56.908Z",
-      "last_pushed_at": "2026-12-07T20:05:56.908Z",
+      "last_pushed_at": "2026-12-07T20:14:17.094Z",
       "language": "python",
-      "lines": 11
+      "lines": 7
     }
   }
 }
