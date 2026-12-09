@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:13:04.733Z",
+  "generated_at": "2026-12-09T15:34:03.109Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -162,9 +162,9 @@
       "url": "https://www.deep-ml.com/problems/1278",
       "path": "problems/1278-tensor-puzzle-reverse-a-vector",
       "first_solved_at": "2026-12-09T11:13:03.906Z",
-      "last_pushed_at": "2026-12-09T11:13:03.906Z",
+      "last_pushed_at": "2026-12-09T15:34:02.084Z",
       "language": "python",
-      "lines": 9
+      "lines": 8
     }
   }
 }
