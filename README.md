@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**15** solved · 9 problems · 0 labs · 2 math · 4 intuition
+**16** solved · 9 problems · 0 labs · 2 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Every input meets every error](https://www.deep-ml.com/intuition/every-input-meets-every-error) | easy | 2026-12-06 | [solution](intuition/every-input-meets-every-error-every-input-meets-every-error) |
+| [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-10 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-06 | [solution](intuition/match-score-match-score) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-10 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-06 | [solution](intuition/whos-to-blame-who-s-to-blame) |
