@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:34:03.109Z",
+  "generated_at": "2026-12-10T11:19:39.454Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -163,6 +163,19 @@
       "path": "problems/1278-tensor-puzzle-reverse-a-vector",
       "first_solved_at": "2026-12-09T11:13:03.906Z",
       "last_pushed_at": "2026-12-09T15:34:02.084Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:1275": {
+      "kind": "problem",
+      "id": "1275",
+      "title": "Tensor Puzzle: First-Order Difference",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1275",
+      "path": "problems/1275-tensor-puzzle-first-order-difference",
+      "first_solved_at": "2026-12-10T11:19:38.388Z",
+      "last_pushed_at": "2026-12-10T11:19:38.388Z",
       "language": "python",
       "lines": 8
     }
