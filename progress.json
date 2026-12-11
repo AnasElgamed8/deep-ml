@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:22:07.347Z",
+  "generated_at": "2026-12-11T14:27:40.060Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -251,9 +251,9 @@
       "url": "https://www.deep-ml.com/problems/1279",
       "path": "problems/1279-tensor-puzzle-compress-keep-true-positions",
       "first_solved_at": "2026-12-11T14:22:06.456Z",
-      "last_pushed_at": "2026-12-11T14:22:06.456Z",
+      "last_pushed_at": "2026-12-11T14:27:38.507Z",
       "language": "python",
-      "lines": 13
+      "lines": 10
     }
   }
 }
