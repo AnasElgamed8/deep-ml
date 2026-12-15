@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:57:52.027Z",
+  "generated_at": "2026-12-15T10:55:45.439Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -365,6 +365,19 @@
       "last_pushed_at": "2026-12-15T09:57:50.766Z",
       "language": "python",
       "lines": 2
+    },
+    "problem:214": {
+      "kind": "problem",
+      "id": "214",
+      "title": "Chain Rule for Composite Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/214",
+      "path": "problems/0214-chain-rule-for-composite-functions",
+      "first_solved_at": "2026-12-15T10:55:43.861Z",
+      "last_pushed_at": "2026-12-15T10:55:43.861Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
